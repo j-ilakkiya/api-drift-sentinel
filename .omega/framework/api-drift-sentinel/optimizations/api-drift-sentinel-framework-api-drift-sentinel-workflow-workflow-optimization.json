@@ -1,0 +1,43 @@
+{
+  "agents": [
+    "../agents/api-drift-sentinel.json"
+  ],
+  "candidates": [
+    {
+      "agents": [
+        "../agents/api-drift-sentinel.json"
+      ],
+      "description": "Baseline candidate generated from a code-first Omega workflow.",
+      "id": "api-drift-sentinel-workflow-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "bundleId": "api-drift-sentinel-framework",
+            "role": "baseline",
+            "workflowId": "api-drift-sentinel-workflow"
+          }
+        }
+      },
+      "workflow": "../workflows/api-drift-sentinel-workflow.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "id": "api-drift-sentinel-framework-api-drift-sentinel-workflow-workflow-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "bundleId": "api-drift-sentinel-framework",
+        "optimizer": "workflow",
+        "workflowId": "api-drift-sentinel-workflow"
+      }
+    }
+  },
+  "workflowEvalSuites": [
+    "../workflow-evals/api-drift-sentinel-framework-api-drift-sentinel-workflow-workflow-eval.json"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "candidates": [
+    {
+      "description": "Baseline candidate generated from a code-first Omega agent.",
+      "id": "api-drift-sentinel-baseline",
+      "metadata": {
+        "omega": {
+          "framework": {
+            "agentId": "api-drift-sentinel",
+            "bundleId": "api-drift-sentinel-framework",
+            "role": "baseline"
+          }
+        }
+      },
+      "spec": "../agents/api-drift-sentinel.json"
+    }
+  ],
+  "constraints": {
+    "maxFailedScenarios": 0,
+    "maxFailedSuites": 0,
+    "minImprovement": 0,
+    "minScore": 1,
+    "requireAllPassed": true
+  },
+  "evalSuites": [
+    "../evals/api-drift-sentinel-framework-api-drift-sentinel-agent-eval.json"
+  ],
+  "id": "api-drift-sentinel-framework-api-drift-sentinel-agent-optimization",
+  "metadata": {
+    "omega": {
+      "framework": {
+        "agentId": "api-drift-sentinel",
+        "bundleId": "api-drift-sentinel-framework",
+        "optimizer": "agent"
+      }
+    }
+  }
+}
